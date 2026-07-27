@@ -24,7 +24,7 @@
 
 ###
 
-<p align="left">🌍 Sou do Paraná, Brasil<br>🎓 Estudante de Inteligência Artificial<br>⚡ Engenheira de Dados Jr<br>🎯 Foco em Python, R, SQL, C++<br>✨ Criando projetos para aprimorar minhas habilidades</p>
+<p align="left">🌍 Sou do Paraná, Brasil<br>🎓 Estudante de Inteligência Artificial<br>⚡ Engenheira de Dados Jr<br>🎯 Foco em Python, SQL, AWS, Pipeline<br>✨ Criando projetos para aprimorar minhas habilidades</p>
 
 ###
 
