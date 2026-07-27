@@ -8,7 +8,7 @@
 ###
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=F736CA&background=FF56FF00&center=true&width=435&lines=Aspiring+Data+Analyst" alt="Typing SVG" /></a> 
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=F736CA&background=FF56FF00&center=true&width=435&lines=Data Engenieer" alt="Typing SVG" /></a> 
 </div>
 
 <div align="center">
@@ -24,7 +24,7 @@
 
 ###
 
-<p align="left">🌍 Sou do Paraná, Brasil<br>🎓 Estudante de Inteligência Artificial<br>⚡ Aspirante a Analista de Dados com interesse em Automação e IA<br>🎯 Foco em Python, R, SQL, C++<br>✨ Criando projetos para aprimorar minhas habilidades</p>
+<p align="left">🌍 Sou do Paraná, Brasil<br>🎓 Estudante de Inteligência Artificial<br>⚡ Engenheira de Dados Jr<br>🎯 Foco em Python, R, SQL, C++<br>✨ Criando projetos para aprimorar minhas habilidades</p>
 
 ###
 
