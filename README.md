@@ -15,7 +15,7 @@
 🌍 Paraná, Brasil<br>
 🎓 Estudante de Inteligência Artificial e Ciência de Dados na Faculdade Donaduzzi<br>
 🎯 Foco em visão computacional e deep learning<br>
-🩻 Estagiária de Engenharia de Dados no CEONC-IA, com imagens de mamografia
+🩻 Bolsista de pesquisa em IA aplicada à mamografia
 
 ### Publicação
 
