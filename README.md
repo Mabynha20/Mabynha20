@@ -15,7 +15,7 @@
 🌍 Paraná, Brasil<br>
 🎓 Estudante de Inteligência Artificial e Ciência de Dados na Faculdade Donaduzzi<br>
 🎯 Foco em visão computacional e deep learning<br>
-🩻 Bolsista de pesquisa em IA aplicada à mamografia
+🩻 Engenheira de dados e bolsista de pesquisa em IA aplicada à mamografia
 
 ### Publicação
 
